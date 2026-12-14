@@ -2,14 +2,8 @@
 
 package main
 
-import (
-	"fmt"
-	"time"
-)
+import "gsas/decision"
 
 func main() {
-	fmt.Println("gsas layer running...")
-	for {
-		time.Sleep(time.Hour)
-	}
+	decision.Run()
 }
